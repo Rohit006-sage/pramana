@@ -1,0 +1,159 @@
+:root{
+  color-scheme:light;
+  --bg:#F6F7F4;
+  --surface:#FFFFFF;
+  --surface-2:#FBFCFA;
+  --border:#DDE3DD;
+  --ink:#14201B;
+  --ink-2:#4B5A52;
+  --ink-3:#6B7A72;
+  --primary:#1B6B4A;
+  --primary-ink:#FFFFFF;
+  --accent:#0F766E;
+  --accent-soft:#DCF2EE;
+  --amber:#B45309;
+  --amber-soft:#FBEBD0;
+  --danger:#9B2C1F;
+  --danger-soft:#FBE4E0;
+  --info:#1D4ED8;
+  --info-soft:#E3EBFD;
+  --line:var(--border);
+  --green:var(--primary);
+  --muted:var(--ink-3);
+  --canvas:var(--bg);
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'DM Sans',Arial,sans-serif;
+  --space-1:4px;
+  --space-2:8px;
+  --space-3:12px;
+  --space-4:16px;
+  --space-6:24px;
+  --space-8:32px;
+  --space-12:48px;
+  --space-18:72px;
+  --space-24:96px;
+  --radius-sm:8px;
+  --radius-card:12px;
+  --radius-panel:16px;
+  --shadow-card:0 1px 2px rgba(20,32,27,.06);
+  --shadow-popover:0 8px 24px rgba(20,32,27,.10);
+}
+
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0E1513;
+  --surface:#141D1A;
+  --surface-2:#18221F;
+  --border:#243029;
+  --ink:#E8EFEA;
+  --ink-2:#A9B8AF;
+  --ink-3:#91A198;
+  --primary:#2E9E6F;
+  --primary-ink:#07130D;
+  --accent:#3FB8AA;
+  --accent-soft:#16342F;
+  --amber:#F0B45F;
+  --amber-soft:#382916;
+  --danger:#F0897A;
+  --danger-soft:#3A211F;
+  --info:#89A9FF;
+  --info-soft:#1B2945;
+  --line:var(--border);
+  --green:var(--primary);
+  --muted:var(--ink-3);
+  --canvas:var(--bg);
+  --shadow-card:0 1px 2px rgba(0,0,0,.25);
+  --shadow-popover:0 8px 24px rgba(0,0,0,.35);
+}
+
+body{background:var(--bg);color:var(--ink);font-family:var(--sans)}
+button,input,textarea,select{font-family:var(--sans)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.icon-btn.theme-toggle{color:var(--ink-2)}
+.content{max-width:1200px}
+button,a,input,textarea,select{transition:background-color 120ms cubic-bezier(.2,.7,.2,1),border-color 120ms cubic-bezier(.2,.7,.2,1),color 120ms cubic-bezier(.2,.7,.2,1)}
+
+html[data-theme="dark"] body,
+html[data-theme="dark"] .shell,
+html[data-theme="dark"] .main,
+html[data-theme="dark"] .content,
+html[data-theme="dark"] .student-startups-page{background:var(--bg);color:var(--ink)}
+html[data-theme="dark"] .sidebar,
+html[data-theme="dark"] .topbar,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .company-card,
+html[data-theme="dark"] .notification-panel,
+html[data-theme="dark"] .auth-card,
+html[data-theme="dark"] .public-card,
+html[data-theme="dark"] .ss-topbar,
+html[data-theme="dark"] .ss-card,
+html[data-theme="dark"] .ss-detail-panel,
+html[data-theme="dark"] .ss-filters,
+html[data-theme="dark"] .certificate-card{background:var(--surface);border-color:var(--border);color:var(--ink)}
+html[data-theme="dark"] .nav-btn,
+html[data-theme="dark"] .crumb,
+html[data-theme="dark"] .greeting p,
+html[data-theme="dark"] .section-head p,
+html[data-theme="dark"] .notification-item small,
+html[data-theme="dark"] .notification-item time,
+html[data-theme="dark"] .auth-intro,
+html[data-theme="dark"] .auth-links,
+html[data-theme="dark"] .public-project p,
+html[data-theme="dark"] .ss-heading p{color:var(--ink-2)}
+html[data-theme="dark"] .icon-btn,
+html[data-theme="dark"] .auth-signout,
+html[data-theme="dark"] .auth-form input,
+html[data-theme="dark"] .auth-form textarea,
+html[data-theme="dark"] .auth-form select,
+html[data-theme="dark"] .role-select,
+html[data-theme="dark"] .demo-login,
+html[data-theme="dark"] .searchbox,
+html[data-theme="dark"] .filter-select,
+html[data-theme="dark"] .ss-search input,
+html[data-theme="dark"] .ss-sort select,
+html[data-theme="dark"] .ss-filters select{background:var(--surface-2);border-color:var(--border);color:var(--ink)}
+html[data-theme="dark"] .notification-item,
+html[data-theme="dark"] .notification-panel-head button{background:var(--surface);color:var(--ink)}
+html[data-theme="dark"] .notification-item:hover,
+html[data-theme="dark"] .auth-role.selected,
+html[data-theme="dark"] .demo-login:hover{background:var(--surface-2)}
+html[data-theme="dark"] .auth-role{background:var(--surface);border-color:var(--border);color:var(--ink-2)}
+html[data-theme="dark"] .auth-role strong,
+html[data-theme="dark"] .auth-card h1,
+html[data-theme="dark"] .company-info strong,
+html[data-theme="dark"] .notification-item strong{color:var(--ink)}
+html[data-theme="dark"] .help-card,
+html[data-theme="dark"] .progress-card,
+html[data-theme="dark"] .startup-settings-grid>div,
+html[data-theme="dark"] .ss-open-role{background:var(--surface-2);border-color:var(--border)}
+html[data-theme="dark"] .admin-portal{background:var(--bg);color:var(--ink)}
+html[data-theme="dark"] .ap-sidebar,
+html[data-theme="dark"] .ap-topbar,
+html[data-theme="dark"] .ap-panel,
+html[data-theme="dark"] .ap-stats article,
+html[data-theme="dark"] .ap-alert-popover{background:var(--surface);border-color:var(--border);color:var(--ink)}
+html[data-theme="dark"] .ap-main,
+html[data-theme="dark"] .ap-content{background:var(--bg)}
+html[data-theme="dark"] .ap-nav,
+html[data-theme="dark"] .ap-breadcrumb,
+html[data-theme="dark"] .ap-panel-head p,
+html[data-theme="dark"] .ap-row-copy span,
+html[data-theme="dark"] .ap-row-copy small,
+html[data-theme="dark"] .ap-stats article>small{color:var(--ink-2)}
+html[data-theme="dark"] .ap-nav:hover,
+html[data-theme="dark"] .ap-nav.active,
+html[data-theme="dark"] .ap-review-button{background:var(--surface-2);border-color:var(--border);color:var(--accent)}
+html[data-theme="dark"] .ap-button.secondary,
+html[data-theme="dark"] .ap-icon-action,
+html[data-theme="dark"] .ap-signout{background:var(--surface-2);border-color:var(--border);color:var(--ink-2)}
+html[data-theme="dark"] .ap-search{background:var(--surface-2);border-color:var(--border)}
+html[data-theme="dark"] .ap-search input{background:transparent;color:var(--ink)}
+html[data-theme="dark"] .ap-startup-row,
+html[data-theme="dark"] .ap-approval-row,
+html[data-theme="dark"] .ap-activity-row,
+html[data-theme="dark"] .ap-table-row{border-color:var(--border)}
+html[data-theme="dark"] .card[style*="fffaf5"]{background:var(--surface-2)!important;border-color:var(--border)!important;color:var(--ink)!important}
+html[data-theme="dark"] .card[style*="fffaf5"] [style*="fff0df"]{background:var(--amber-soft)!important;color:var(--amber)!important}
+html[data-theme="dark"] .card[style*="fffaf5"] [style*="8a7867"]{color:var(--ink-2)!important}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

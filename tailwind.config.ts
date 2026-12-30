@@ -1,0 +1,4 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = { content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"], theme: { extend: { colors: { bg: "var(--bg)", surface: "var(--surface)", "surface-2": "var(--surface-2)", border: "var(--border)", ink: "var(--ink)", "ink-2": "var(--ink-2)", "ink-3": "var(--ink-3)", primary: "var(--primary)", "primary-ink": "var(--primary-ink)", accent: "var(--accent)", "accent-soft": "var(--accent-soft)", amber: "var(--amber)", danger: "var(--danger)", info: "var(--info)", forest: "var(--primary)", mint: "var(--accent-soft)", canvas: "var(--bg)" }, fontFamily: { sans: ["var(--sans)", "Arial", "sans-serif"], display: ["var(--serif)", "Georgia", "serif"] }, borderRadius: { card: "var(--radius-card)", panel: "var(--radius-panel)" }, boxShadow: { card: "var(--shadow-card)", popover: "var(--shadow-popover)" } } }, plugins: [] };
+export default config;
