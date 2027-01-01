@@ -1,5 +1,7 @@
 # Pramana
 
+![CI](https://github.com/Rohit006-sage/pramana/actions/workflows/ci.yml/badge.svg)
+
 ### Skills. Proof. Opportunities.
 
 ## 2. Project overview
